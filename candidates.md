@@ -1,6 +1,6 @@
 # Candidates and scoring
 
-Scored 0-20 against the judge brief (on-subject, laugh/impact, freshness, specificity, timing).
+Scored 0-20 against the judge brief (printer failing at the worst moment, real laugh, one spoken line, fresh angle, human voice).
 
 - [19/20] **(chosen)** It printed the test page perfectly, then saw my boarding pass, checked the departure time, and chose violence.
 - [17/20] The printer works for everyone's 40-page reports; it only faints when it smells my deadline.
